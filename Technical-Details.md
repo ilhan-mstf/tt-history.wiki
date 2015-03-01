@@ -22,5 +22,5 @@ GetTrends with woeid, startTimestamp, endTimestamp=0
 * Cache result with its start and end time (Before every GetTrends request check for the cache)
 
 # Sample (Client) Requests
-http://tt-history.appspot.com/rpc?woeid=23424969&history=ld&limit=50 (Most talked 50 trending topics of last day in TURKEY (woeid=23424969))
-http://tt-history.appspot.com/rpc?woeid=23424969&timestamp=1425074400&end_timestamp=1425160800&limit=50 (Most talked 50 trending topics in TURKEY (woeid=23424969) between 02/28/2015, 12:00:00 AM GMT+2:00 (1425074400) and 3/1/2015, 12:00:00 AM GMT+2:00 (1425160800))
+* /rpc?woeid=23424969&history=ld&limit=50 (Most talked 50 trending topics of last day in TURKEY (woeid=23424969))
+* /rpc?woeid=23424969&timestamp=1425074400&end_timestamp=1425160800&limit=50 (Most talked 50 trending topics in TURKEY (woeid=23424969) between 02/28/2015, 12:00:00 AM GMT+2:00 (1425074400) and 3/1/2015, 12:00:00 AM GMT+2:00 (1425160800))
