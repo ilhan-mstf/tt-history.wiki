@@ -3,10 +3,10 @@
         name      = String  # Trending Topic name
         woeid     = Integer # Region
         timestamp = Integer # Insert time
-        time      = Integer # Time interval (or duration)
+        time      = Integer # Time span (or duration)
 
 # Data Statistics
-Daily 1440 new entries are inserted for every different woied. Currently (February 28) there are 1.7M entries in the datastore. Total size of entities are 249MB (or 1.7GB with indexes.)
+Daily (max(50)*request_frequency(10min)=max(7200)) new entries are inserted for every different woied. Currently (February 28) there are 1.7M entries in the datastore. Total size of entities are 249MB (or 1.7GB with indexes.)
 
 # Fetch Strategies
 GetTrends with woeid, startTimestamp, endTimestamp=0
